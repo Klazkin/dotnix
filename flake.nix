@@ -4,16 +4,16 @@
 
   inputs = {
     # NixOS official package source
-    nixpkgs.url = "github:NixOS/nixpkgs/nixos-26.05";
+    nixpkgs.url = "github:NixOS/nixpkgs/nixos-26.11";
 
     home-manager = {
-      url = "github:nix-community/home-manager/release-26.05";
+      url = "github:nix-community/home-manager/release-26.11";
       inputs.nixpkgs.follows = "nixpkgs";
     };
 
     gnome-rounded-blur.url = "github:Klazkin/nix-gnome-rounded-blur";
 
-    stylix.url = "github:danth/stylix/release-26.05";
+    stylix.url = "github:danth/stylix/release-26.11";
 
     spicetify-nix.url = "github:Gerg-L/spicetify-nix";
 

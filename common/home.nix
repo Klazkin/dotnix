@@ -41,7 +41,6 @@
     pinta
     nixd # nix language server
     nil # also a nix lang server
-    nixfmt-classic # nix formatter
     bottles
   ];
 
